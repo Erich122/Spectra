@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.exe
+*.dll
+*.pdb
+build/
+Optimizations/
+CPU-Top.txt
